@@ -1,70 +1,59 @@
-# InternPro_Team9
-# 📊 EDA Platform
+# Exploratory Data Analysis Platform
 
-A modern and interactive Exploratory Data Analysis (EDA) platform built with **React**, **Vite**, **TypeScript**, **Tailwind CSS**, and powerful data libraries like **Plotly.js**, **PapaParse**, **XLSX**, and **Simple Statistics**.
+An interactive browser-based workspace for exploring tabular datasets. Upload CSV or Excel files and inspect distributions, data quality, correlations, outliers and time-series patterns.
 
----
+## Features
 
-## 🚀 Features
+- Import CSV, XLSX and XLS datasets.
+- Generate descriptive data profiles and distribution views.
+- Explore correlations and heatmaps.
+- Inspect outliers with boxplots.
+- Review missing-value patterns.
+- Explore time-series data.
+- Use bundled sample datasets for trying the interface.
 
-- Upload and analyze **CSV**, **XLSX**, or **XLS** datasets
-- Automatic **data profiling**, **distributions**, and **correlation heatmaps**
-- **Outlier detection** with boxplots
-- **Missing value** analysis
-- Advanced **Time Series Analysis**
-- Built-in **sample datasets** for demo and testing
+## Technology
 
----
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Plotly.js
+- PapaParse
+- XLSX
+- Simple Statistics
 
-## 🛠️ Prerequisites
+## Requirements
 
-Ensure you have the following installed:
+- Node.js 16 or later
+- npm
+- Git (for cloning)
 
-- [Node.js](https://nodejs.org/) (version 16 or higher)
-- npm (comes with Node.js) or yarn
-- Git (optional, for cloning)
+## Run locally
 
----
+```bash
+git clone https://github.com/Vinayp-dev/InternPro_Team9.git
+cd InternPro_Team9
+npm install
+npm run dev
+```
 
-## 📥 Installation
+Open the local URL printed by Vite (typically `http://localhost:5173`).
 
-1. **Clone the Repository**
-   ```bash
-   git clone <your-repository-url>
-   cd eda-platform
-2. ```bash
-   npm install
-   
-This will install:
+## Production build
 
-React + TypeScript
+```bash
+npm run build
+```
 
-Vite (build tool)
+## How to use
 
-Tailwind CSS
+1. Launch the application.
+2. Upload a CSV or Excel dataset, or choose a sample dataset if available.
+3. Explore the generated profile and visualizations.
+4. Review missing values, distributions, correlations and outliers.
+5. Use the time-series views when the dataset contains date/time information.
 
-Plotly.js
+## Notes
 
-XLSX
-
-PapaParse
-
-Simple Statistics
-
-Date-fns
-
-And other dependencies
-
-3. Start Development Server
-   ```bash
-      npm run dev
-output:  VITE v5.4.2  ready in 500 ms
-
-➜  Local:   http://localhost:5173/
-➜  Network: use --host to expose
-➜  press h + enter to show help
-
-4. Open in Browser
-
-Visit: http://localhost:5173
-You should see the EDA platform landing page!
+This repository was developed as a team project. The repository name retains its original team identifier; the application itself is an Exploratory Data Analysis platform.
